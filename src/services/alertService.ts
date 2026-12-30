@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/alerts";
+const API_URL =  "https://sentinel-ktlz.onrender.com/alerts";
 
 export async function getAlerts() {
   const response = await fetch(API_URL);

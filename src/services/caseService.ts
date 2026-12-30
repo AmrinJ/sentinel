@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:3000/cases";
+const API_URL = "https://sentinel-ktlz.onrender.com/cases";
 
 export interface Case {
   id: string;
